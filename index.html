@@ -80,11 +80,11 @@ body{font-family:'Roboto',sans-serif;background:#0a1535;color:var(--text-dark)}
 
 /* INFO CARDS */
 .info-cards{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:.9rem}
-.info-card{background:var(--cream);border-radius:8px;padding:1rem;border-left:3px solid var(--gold)}
-.info-card h4{font-size:12.5px;font-weight:700;color:var(--navy);margin-bottom:.35rem}
-.info-card p{font-size:12px;color:var(--text-muted);line-height:1.6}
+.info-card{background:rgba(255,255,255,.06);border-radius:8px;padding:1rem;border-left:3px solid var(--gold)}
+.info-card h4{font-size:12.5px;font-weight:700;color:var(--gold);margin-bottom:.35rem}
+.info-card p{font-size:12px;color:#b8c8e8;line-height:1.6}
 .info-card.clickable{cursor:pointer;transition:.2s}
-.info-card.clickable:hover{background:#f3f0e8}
+.info-card.clickable:hover{background:rgba(255,255,255,.10)}
 
 /* SERMON CARDS */
 .sermon-tabs{display:flex;gap:5px;margin-bottom:1.1rem;flex-wrap:wrap}
@@ -460,13 +460,13 @@ body{padding-bottom:70px}
     </div>
   </div>
 
-  <!-- BIBLE STUDY BANNER -->
-  <div style="background:rgba(201,168,76,.10);border-top:1px solid rgba(201,168,76,.25);border-bottom:1px solid rgba(201,168,76,.25);padding:.85rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap">
+  <!-- BIBLE STUDY BANNER (sticky) -->
+  <div style="position:sticky;top:0;z-index:290;background:rgba(15,27,76,.97);backdrop-filter:blur(10px);border-bottom:2px solid #c9a84c;padding:.6rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap">
     <div>
-      <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:.85rem;color:#eef2ff;letter-spacing:.3px">📖 Cell Bible Study — Join Online</div>
-      <div style="font-size:.75rem;color:#c9a84c;margin-top:.2rem">Every Tuesday &middot; 6:00 PM – 7:30 PM</div>
+      <div style="font-family:'Poppins',sans-serif;font-weight:700;font-size:.82rem;color:#eef2ff;letter-spacing:.3px">📖 Cell Bible Study — Join Online</div>
+      <div style="font-size:.72rem;color:#c9a84c;margin-top:.15rem">Every Tuesday &middot; 6:00 PM – 7:30 PM</div>
     </div>
-    <a href="https://meet.google.com/pzy-nzcs-xfc" target="_blank" rel="noopener" style="background:#c9a84c;color:#0f1b4c;font-family:'Poppins',sans-serif;font-weight:700;font-size:.78rem;padding:8px 18px;border-radius:20px;text-decoration:none;white-space:nowrap;letter-spacing:.3px">Join Now →</a>
+    <a href="https://meet.google.com/pzy-nzcs-xfc" target="_blank" rel="noopener" style="background:#c9a84c;color:#0f1b4c;font-family:'Poppins',sans-serif;font-weight:700;font-size:.78rem;padding:7px 16px;border-radius:20px;text-decoration:none;white-space:nowrap;letter-spacing:.3px">Join Now →</a>
   </div>
 
   <!-- WELCOME VIDEO -->
@@ -559,6 +559,10 @@ body{padding-bottom:70px}
       <div class="info-card clickable" onclick="window.location='/give'">
         <h4>🙏 Support the Ministry</h4>
         <p>Tithe, offering, scholarship fund &amp; building fund — partner with us to reach the nations</p>
+      </div>
+      <div class="info-card clickable" style="grid-column:span 2;border-left-color:#00e5ff;background:rgba(0,229,255,.06)" onclick="window.open('https://meet.google.com/pzy-nzcs-xfc','_blank')">
+        <h4 style="color:#00e5ff">🎙️ Cell Bible Study — Join Online</h4>
+        <p>Every Tuesday 6:00 PM – 7:30 PM &nbsp;·&nbsp; <span style="color:#c9a84c;font-weight:600">meet.google.com/pzy-nzcs-xfc</span></p>
       </div>
     </div>
   </div>
